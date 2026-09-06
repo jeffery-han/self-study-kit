@@ -1,0 +1,37 @@
+{
+  "course": "示例课程 · Algebra",
+  "sections": [
+    {
+      "topic": "平方与勾股关系",
+      "order": 2,
+      "content": "### 先理解平方\n\n$x^2$ 表示 $x\\times x$。例如 \\(2^2=4\\)。这里 x 是实数。\n\n- 平方非负。\n- 正负两个数可能具有相同平方。\n\n直角三角形的两条直角边为 a、b，斜边为 c：\n\n$$\na^2+b^2=c^2\n$$\n\n取 a=3、b=4，得到 \\[c=\\sqrt{9+16}=5\\]。\n\n```python\nx = 2\nprint(x ** 2)  # $x^2$ stays code\n```\n\n来源：examples/demo-source.md, Example 1（生成的演示材料，非官方课程资料）。",
+      "summary": "- $x^2\\geq 0$（实数 x）。\n- 直角三角形：$a^2+b^2=c^2$，c 为斜边。",
+      "examples": [
+        {
+          "text": "生成的演示来源，逐字引用：For x = 2, compute x². Answer: 4.",
+          "provenance": "historical",
+          "source_locator": "examples/demo-source.md, Example 1 (generated demo source)"
+        },
+        {
+          "text": "取 x=-2，则 $x^2=4$。检验：$(-2)\\times(-2)=4$。",
+          "provenance": "generated"
+        }
+      ],
+      "exercises": [
+        {
+          "text": "从演示练习的 x=3 改为 x=4：计算 $x^2$。答案：16；检验：4×4=16。原始来源是生成的演示材料。",
+          "provenance": "adapted",
+          "source_locator": "examples/demo-source.md, Exercise 1 (generated demo source)"
+        }
+      ]
+    },
+    {
+      "topic": "实数与符号",
+      "order": 1,
+      "content": "用 x 表示一个实数。先辨认数值，再代入公式。\n\n1. 写出已知量。\n2. 标明运算和假设。",
+      "summary": "x：实数；代入前检查符号与假设。",
+      "examples": [],
+      "exercises": []
+    }
+  ]
+}
