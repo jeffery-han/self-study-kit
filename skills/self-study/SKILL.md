@@ -11,6 +11,7 @@ Use one `output/self-studying/notes-bank.json` per course as the source for both
 2. Read [references/provenance.md](references/provenance.md) before selecting examples or exercises. The rules are self-contained; no other pack is required.
 3. Initialize the output directory with `python3 <skill-dir>/scripts/self_study_cli.py init output/self-studying --course "<course name>"`. Resolve `<skill-dir>` relative to this file. Existing bank content is preserved. Initial non-interactive format is Markdown; `configure` changes format when run interactively.
 4. Author the bank using [references/schema.md](references/schema.md). Teach notation, assumptions, reasoning, and worked examples in `content`; write `summary` for refreshing already-learned material. Check derivations and answers against sources or an independent calculation. Record uncertainty where evidence cannot resolve it.
+   For any interactive HTML lesson page, built by the CLI or by a course-specific builder, follow [references/interactive-lessons.md](references/interactive-lessons.md): authored lessons rather than dumped bank text, a check ending every part at real-assessment difficulty, independently verified answers, and progress that survives a refresh.
 5. Validate, then build the requested mode (default `both`). Inspect content, source labels, math, and rendered layout before handing it off. A passing schema check establishes structure, not factual correctness.
 
 ```bash
